@@ -1,31 +1,9 @@
 {
-  "boe_date": "20261127",
-  "generated_at": "2026-11-27T18:24:27.630925+01:00",
-  "count": 18,
-  "known_value_count": 16,
-  "total_value_eur": 273967407.95000005,
-  "deadline_count": 18,
-  "items": [
-    {
-      "id": "BOE-B-2026-39138",
-      "title": "Anuncio de licitación de: Presidencia de la Confederación Hidrográfica del Guadalquivir. Objeto: Contrato de obras de adecuación de los sistemas de auscultación de las presas de la zona de Sevilla. Expediente: SE(DT)-6282.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39138",
-      "value_eur": 229485259.0,
-      "deadline": "Hasta las 19:00 horas del 21 de enero de 2027 (la presentación de ofertas y solicitudes de participación se llevará a cabo utilizando medios electrónicos)"
-    },
-    {
-      "id": "BOE-B-2026-39156",
-      "title": "Anuncio de licitación de: Gerencia de Informática de la Seguridad Social. Objeto: Servicios de seguridad de los sistemas de información de la Gerencia de Informática de la Seguridad Social. Expediente: 2026/7028.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39156",
-      "value_eur": 22925795.06,
-      "deadline": "Hasta las 23:59 horas del 11 de diciembre de 2026"
-    },
-    {
-      "id": "BOE-B-2026-39118",
-      "title": "Anuncio de licitación de: Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC). Objeto: Servicios de mantenimiento, evolución y operación del servicio de mensajería corporativa del Ministerio de Defensa (MENSADEF). Expediente: 2026/SP03032007/0000000707E.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39118",
-      "value_eur": 5026756.24,
-      "deadline": "Hasta las 23:59 horas del 7 de diciembre de 2026"
-    }
-  ]
+  "boe_date": "20261128",
+  "generated_at": "2026-11-28T17:06:47.697364+01:00",
+  "count": 0,
+  "known_value_count": 0,
+  "total_value_eur": 0,
+  "deadline_count": 0,
+  "items": []
 }
