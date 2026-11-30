@@ -1,9 +1,31 @@
 {
-  "boe_date": "20261128",
-  "generated_at": "2026-11-29T17:10:06.753652+01:00",
-  "count": 0,
-  "known_value_count": 0,
-  "total_value_eur": 0,
-  "deadline_count": 0,
-  "items": []
+  "boe_date": "20261130",
+  "generated_at": "2026-11-30T21:09:05.954164+01:00",
+  "count": 15,
+  "known_value_count": 13,
+  "total_value_eur": 28313667.19,
+  "deadline_count": 15,
+  "items": [
+    {
+      "id": "BOE-B-2026-39566",
+      "title": "Anuncio de licitación de: Dirección General de Carreteras. Objeto: OC-P-26003; 54.643/26 Rehabilitación estructural del firme de la autovía A-67, Cantabria-Meseta, entre los pp.kk. 52+700 al 67+520, ambas calzadas. Provincia de Palencia.32-P-3360. Expediente: C54263426003.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39566",
+      "value_eur": 16837193.41,
+      "deadline": "Hasta las 19:00 horas del 2 de febrero de 2027"
+    },
+    {
+      "id": "BOE-B-2026-39564",
+      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Servicios para la redacción del proyecto de construcción de actuaciones para la implantación de servicios de autopista ferroviaria en los tramos Madrid - Valladolid - Burgos - Júndiz. Expediente: 3.26/27507.0200.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39564",
+      "value_eur": 4673657.32,
+      "deadline": "Hasta las 13:00 horas del 26 de enero de 2027"
+    },
+    {
+      "id": "BOE-B-2026-39577",
+      "title": "Anuncio de licitación de: Dirección General del Agua. Objeto: Regularización de las condiciones estructurales y refuerzo de los sistemas de control y seguimiento en la Presa de la Tajera (Guadalajara). Expediente: 03.118-0325/2111.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39577",
+      "value_eur": 1845885.07,
+      "deadline": "Hasta las 09:00 horas del 17 de diciembre de 2026"
+    }
+  ]
 }
