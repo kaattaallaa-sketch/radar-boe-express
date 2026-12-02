@@ -1,31 +1,31 @@
 {
-  "boe_date": "20261130",
-  "generated_at": "2026-11-30T21:09:05.954164+01:00",
-  "count": 15,
-  "known_value_count": 13,
-  "total_value_eur": 28313667.19,
-  "deadline_count": 15,
+  "boe_date": "20261201",
+  "generated_at": "2026-12-02T05:17:51.755690+01:00",
+  "count": 26,
+  "known_value_count": 22,
+  "total_value_eur": 314546531.93000007,
+  "deadline_count": 26,
   "items": [
     {
-      "id": "BOE-B-2026-39566",
-      "title": "Anuncio de licitación de: Dirección General de Carreteras. Objeto: OC-P-26003; 54.643/26 Rehabilitación estructural del firme de la autovía A-67, Cantabria-Meseta, entre los pp.kk. 52+700 al 67+520, ambas calzadas. Provincia de Palencia.32-P-3360. Expediente: C54263426003.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39566",
-      "value_eur": 16837193.41,
-      "deadline": "Hasta las 19:00 horas del 2 de febrero de 2027"
+      "id": "BOE-B-2026-39702",
+      "title": "Anuncio de licitación de: Jefatura de Asuntos Económicos del Mando de Apoyo Logístico. Objeto: Adquisición de munición artillería de campaña 155 MM alcance extendido. Expediente: 2026/ETSAE0906/00003906E.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39702",
+      "value_eur": 269200000.0,
+      "deadline": "Hasta las 12:00 horas del 23 de diciembre de 2026"
     },
     {
-      "id": "BOE-B-2026-39564",
-      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Servicios para la redacción del proyecto de construcción de actuaciones para la implantación de servicios de autopista ferroviaria en los tramos Madrid - Valladolid - Burgos - Júndiz. Expediente: 3.26/27507.0200.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39564",
-      "value_eur": 4673657.32,
-      "deadline": "Hasta las 13:00 horas del 26 de enero de 2027"
+      "id": "BOE-B-2026-39687",
+      "title": "Anuncio de licitación de: Consejo de Administración del Patrimonio Nacional. Objeto: Servicios para la gestión de la actividad comercial del Patrimonio Nacional. Expediente: 202630PA0531.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39687",
+      "value_eur": 10442360.01,
+      "deadline": "Hasta las 23:59 horas del 5 de diciembre de 2026"
     },
     {
-      "id": "BOE-B-2026-39577",
-      "title": "Anuncio de licitación de: Dirección General del Agua. Objeto: Regularización de las condiciones estructurales y refuerzo de los sistemas de control y seguimiento en la Presa de la Tajera (Guadalajara). Expediente: 03.118-0325/2111.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39577",
-      "value_eur": 1845885.07,
-      "deadline": "Hasta las 09:00 horas del 17 de diciembre de 2026"
+      "id": "BOE-B-2026-39740",
+      "title": "Anuncio de licitación de: Dirección General del Instituto de Mayores y Servicios Sociales. Objeto: Servicios Generales Complementarios para la atención de usuarios y necesidades generales de funcionamiento del Centro Polivalente de Servicios para Personas Mayores de Melilla. Expediente: 367/2026.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39740",
+      "value_eur": 7933599.09,
+      "deadline": "Hasta las 23:59 horas del 28 de diciembre de 2026"
     }
   ]
 }
