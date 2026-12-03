@@ -1,31 +1,31 @@
 {
-  "boe_date": "20261201",
-  "generated_at": "2026-12-02T05:17:51.755690+01:00",
-  "count": 26,
-  "known_value_count": 22,
-  "total_value_eur": 314546531.93000007,
-  "deadline_count": 26,
+  "boe_date": "20261203",
+  "generated_at": "2026-12-03T09:55:33.106561+01:00",
+  "count": 16,
+  "known_value_count": 12,
+  "total_value_eur": 23159061.819999993,
+  "deadline_count": 16,
   "items": [
     {
-      "id": "BOE-B-2026-39702",
-      "title": "Anuncio de licitación de: Jefatura de Asuntos Económicos del Mando de Apoyo Logístico. Objeto: Adquisición de munición artillería de campaña 155 MM alcance extendido. Expediente: 2026/ETSAE0906/00003906E.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39702",
-      "value_eur": 269200000.0,
-      "deadline": "Hasta las 12:00 horas del 23 de diciembre de 2026"
+      "id": "BOE-B-2026-39889",
+      "title": "Anuncio de licitación de: Junta de Contratación del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación. Objeto: Contrato para la prestación de servicios de agencia de viajes en el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación. Expediente: 202600000158.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39889",
+      "value_eur": 11892487.07,
+      "deadline": "Hasta las 14:30 horas del 14 de diciembre de 2026"
     },
     {
-      "id": "BOE-B-2026-39687",
-      "title": "Anuncio de licitación de: Consejo de Administración del Patrimonio Nacional. Objeto: Servicios para la gestión de la actividad comercial del Patrimonio Nacional. Expediente: 202630PA0531.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39687",
-      "value_eur": 10442360.01,
-      "deadline": "Hasta las 23:59 horas del 5 de diciembre de 2026"
+      "id": "BOE-B-2026-39924",
+      "title": "Anuncio de licitación de: ADIF Alta Velocidad - Presidencia. Objeto: Renovación de los cables de media tensión en el túnel de Abdalajís mediante instalación perchada en hastial y configuración en doble acometida en la LAV Córdoba-Málaga. Expediente: 3.26/20810.0094.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39924",
+      "value_eur": 3903038.52,
+      "deadline": "Hasta las 11:00 horas del 11 de enero de 2027"
     },
     {
-      "id": "BOE-B-2026-39740",
-      "title": "Anuncio de licitación de: Dirección General del Instituto de Mayores y Servicios Sociales. Objeto: Servicios Generales Complementarios para la atención de usuarios y necesidades generales de funcionamiento del Centro Polivalente de Servicios para Personas Mayores de Melilla. Expediente: 367/2026.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39740",
-      "value_eur": 7933599.09,
-      "deadline": "Hasta las 23:59 horas del 28 de diciembre de 2026"
+      "id": "BOE-B-2026-39942",
+      "title": "Anuncio de licitación de: Dirección del Museo Nacional del Prado. Objeto: Suministro de Gasóleo C en el Edificio Villanueva-Jerónimos, Museo Nacional del Prado. Expediente: 26AA0416.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39942",
+      "value_eur": 1959260.4,
+      "deadline": "Hasta las 23:59 horas del 14 de enero de 2027"
     }
   ]
 }
