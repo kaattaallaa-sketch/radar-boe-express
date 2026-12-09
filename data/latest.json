@@ -1,9 +1,31 @@
 {
-  "boe_date": "20261208",
-  "generated_at": "2026-12-08T20:27:42.468476+01:00",
-  "count": 0,
-  "known_value_count": 0,
-  "total_value_eur": 0,
-  "deadline_count": 0,
-  "items": []
+  "boe_date": "20261209",
+  "generated_at": "2026-12-09T23:19:03.884028+01:00",
+  "count": 8,
+  "known_value_count": 6,
+  "total_value_eur": 4546296.859999999,
+  "deadline_count": 8,
+  "items": [
+    {
+      "id": "BOE-B-2026-40329",
+      "title": "Anuncio de licitación de: Instituto Nacional de Estadística INE. Objeto: Contratación de los trabajos de apoyo a la recogida de datos de la Encuesta de Presupuestos Familiares (EPF). Expediente: 2026N0059011.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40329",
+      "value_eur": 1902681.88,
+      "deadline": "Hasta las 23:59 horas del 4 de enero de 2027"
+    },
+    {
+      "id": "BOE-B-2026-40315",
+      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Servicios de asistencia técnica para el control y vigilancia de las obras del proyecto constructivo para la renovación de la señalización en la línea C-5 de Madrid cercanías. Tramo: Atocha - Móstoles El Soto. Expediente: 3.26/27507.0181.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40315",
+      "value_eur": 1152654.06,
+      "deadline": "Hasta las 13:00 horas del 22 de enero de 2027"
+    },
+    {
+      "id": "BOE-B-2026-40290",
+      "title": "Anuncio de licitación de: Dirección General del INTA. Objeto: Analizador vectorial de redes y conversores hasta 330 GHz. Expediente: 582026033800.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40290",
+      "value_eur": 785950.42,
+      "deadline": "Hasta las 11:00 horas del 26 de enero de 2027"
+    }
+  ]
 }
