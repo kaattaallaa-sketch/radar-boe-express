@@ -1,31 +1,31 @@
 {
-  "boe_date": "20261209",
-  "generated_at": "2026-12-09T23:19:03.884028+01:00",
-  "count": 8,
-  "known_value_count": 6,
-  "total_value_eur": 4546296.859999999,
-  "deadline_count": 8,
+  "boe_date": "20261210",
+  "generated_at": "2026-12-11T00:58:26.529949+01:00",
+  "count": 24,
+  "known_value_count": 21,
+  "total_value_eur": 36033124.95000001,
+  "deadline_count": 24,
   "items": [
     {
-      "id": "BOE-B-2026-40329",
-      "title": "Anuncio de licitación de: Instituto Nacional de Estadística INE. Objeto: Contratación de los trabajos de apoyo a la recogida de datos de la Encuesta de Presupuestos Familiares (EPF). Expediente: 2026N0059011.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40329",
-      "value_eur": 1902681.88,
-      "deadline": "Hasta las 23:59 horas del 4 de enero de 2027"
+      "id": "BOE-B-2026-40425",
+      "title": "Anuncio de licitación de: Jefatura de Asuntos Económicos de la Guardia Civil. Objeto: Adquisición de carburante JET A-1, JP-8 y SAF (SUSTAINABLE AVIATION FUEL), para repostar la flota de aeronaves del Servicio Aéreo de la Guardia Civil. Expediente: B/0100/S/26/2.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40425",
+      "value_eur": 15496204.15,
+      "deadline": "Hasta las 23:59 horas del 21 de diciembre de 2026"
     },
     {
-      "id": "BOE-B-2026-40315",
-      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Servicios de asistencia técnica para el control y vigilancia de las obras del proyecto constructivo para la renovación de la señalización en la línea C-5 de Madrid cercanías. Tramo: Atocha - Móstoles El Soto. Expediente: 3.26/27507.0181.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40315",
-      "value_eur": 1152654.06,
-      "deadline": "Hasta las 13:00 horas del 22 de enero de 2027"
+      "id": "BOE-B-2026-40435",
+      "title": "Anuncio de licitación de: ADIF Alta Velocidad - Presidencia. Objeto: Asistencia técnica para el control y vigilancia de las obras de ejecución del proyecto constructivo de montaje de vía de la Línea de Alta Velocidad Murcia-Almería, tramo Lorca-Vera. Expediente: 3.26/20830.0198.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40435",
+      "value_eur": 3284073.64,
+      "deadline": "Hasta las 13:00 horas del 1 de marzo de 2027"
     },
     {
-      "id": "BOE-B-2026-40290",
-      "title": "Anuncio de licitación de: Dirección General del INTA. Objeto: Analizador vectorial de redes y conversores hasta 330 GHz. Expediente: 582026033800.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40290",
-      "value_eur": 785950.42,
-      "deadline": "Hasta las 11:00 horas del 26 de enero de 2027"
+      "id": "BOE-B-2026-40392",
+      "title": "Anuncio de licitación de: Mesa del Congreso de los Diputados. Objeto: Servicios de asistencia técnica para el desarrollo y optimización de las aplicaciones informáticas del Congreso de los Diputados. Expediente: CON-P2026/5400007.0.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40392",
+      "value_eur": 2874368.64,
+      "deadline": "Hasta las 14:00 horas del 14 de enero de 2027"
     }
   ]
 }
