@@ -1,31 +1,31 @@
 {
-  "boe_date": "20261210",
-  "generated_at": "2026-12-11T00:58:26.529949+01:00",
-  "count": 24,
-  "known_value_count": 21,
-  "total_value_eur": 36033124.95000001,
-  "deadline_count": 24,
+  "boe_date": "20261211",
+  "generated_at": "2026-12-12T01:24:08.392533+01:00",
+  "count": 13,
+  "known_value_count": 10,
+  "total_value_eur": 148484899.48,
+  "deadline_count": 13,
   "items": [
     {
-      "id": "BOE-B-2026-40425",
-      "title": "Anuncio de licitación de: Jefatura de Asuntos Económicos de la Guardia Civil. Objeto: Adquisición de carburante JET A-1, JP-8 y SAF (SUSTAINABLE AVIATION FUEL), para repostar la flota de aeronaves del Servicio Aéreo de la Guardia Civil. Expediente: B/0100/S/26/2.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40425",
-      "value_eur": 15496204.15,
-      "deadline": "Hasta las 23:59 horas del 21 de diciembre de 2026"
+      "id": "BOE-B-2026-40543",
+      "title": "Anuncio de licitación de: Consejo Rector de CASA 47 Entidad Pública Empresarial. Objeto: Servicios de gestión del arrendamiento de las viviendas del Parque de Alquiler Asequible y gestión de acompañamientos. Expediente: 133248.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40543",
+      "value_eur": 140852007.4,
+      "deadline": "Hasta las 13:00 horas del 30 de diciembre de 2026 (los licitadores deberán preparar y presentar obligatoriamente sus ofertas de forma electrónica a través de la Plataforma de Contratación del Sector Público (contrataciondelestado.es))"
     },
     {
-      "id": "BOE-B-2026-40435",
-      "title": "Anuncio de licitación de: ADIF Alta Velocidad - Presidencia. Objeto: Asistencia técnica para el control y vigilancia de las obras de ejecución del proyecto constructivo de montaje de vía de la Línea de Alta Velocidad Murcia-Almería, tramo Lorca-Vera. Expediente: 3.26/20830.0198.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40435",
-      "value_eur": 3284073.64,
-      "deadline": "Hasta las 13:00 horas del 1 de marzo de 2027"
+      "id": "BOE-B-2026-40519",
+      "title": "Anuncio de licitación de: Jefatura de Asuntos Económicos del Estado Mayor de la Defensa. Objeto: Contrato de servicios para desarrollo de tareas relacionadas con consultoría en el análisis del entorno de la información, gestión, conocimiento y prospectiva estratégica. Expediente: 2026/SP02002001/00002068E.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40519",
+      "value_eur": 3397353.76,
+      "deadline": "Hasta las 12:00 horas del 11 de enero de 2027"
     },
     {
-      "id": "BOE-B-2026-40392",
-      "title": "Anuncio de licitación de: Mesa del Congreso de los Diputados. Objeto: Servicios de asistencia técnica para el desarrollo y optimización de las aplicaciones informáticas del Congreso de los Diputados. Expediente: CON-P2026/5400007.0.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40392",
-      "value_eur": 2874368.64,
-      "deadline": "Hasta las 14:00 horas del 14 de enero de 2027"
+      "id": "BOE-B-2026-40533",
+      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Suministro y mantenimiento de dispositivos para el ajuste, verificación y calibración de los nuevos sistemas embarcados de los trenes auscultadores. Expediente: 4.26/27510.0099.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40533",
+      "value_eur": 1256826.25,
+      "deadline": "Hasta las 10:00 horas del 4 de enero de 2027"
     }
   ]
 }
