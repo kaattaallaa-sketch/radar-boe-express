@@ -1,31 +1,9 @@
 {
-  "boe_date": "20261211",
-  "generated_at": "2026-12-12T01:24:08.392533+01:00",
-  "count": 13,
-  "known_value_count": 10,
-  "total_value_eur": 148484899.48,
-  "deadline_count": 13,
-  "items": [
-    {
-      "id": "BOE-B-2026-40543",
-      "title": "Anuncio de licitación de: Consejo Rector de CASA 47 Entidad Pública Empresarial. Objeto: Servicios de gestión del arrendamiento de las viviendas del Parque de Alquiler Asequible y gestión de acompañamientos. Expediente: 133248.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40543",
-      "value_eur": 140852007.4,
-      "deadline": "Hasta las 13:00 horas del 30 de diciembre de 2026 (los licitadores deberán preparar y presentar obligatoriamente sus ofertas de forma electrónica a través de la Plataforma de Contratación del Sector Público (contrataciondelestado.es))"
-    },
-    {
-      "id": "BOE-B-2026-40519",
-      "title": "Anuncio de licitación de: Jefatura de Asuntos Económicos del Estado Mayor de la Defensa. Objeto: Contrato de servicios para desarrollo de tareas relacionadas con consultoría en el análisis del entorno de la información, gestión, conocimiento y prospectiva estratégica. Expediente: 2026/SP02002001/00002068E.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40519",
-      "value_eur": 3397353.76,
-      "deadline": "Hasta las 12:00 horas del 11 de enero de 2027"
-    },
-    {
-      "id": "BOE-B-2026-40533",
-      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Suministro y mantenimiento de dispositivos para el ajuste, verificación y calibración de los nuevos sistemas embarcados de los trenes auscultadores. Expediente: 4.26/27510.0099.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40533",
-      "value_eur": 1256826.25,
-      "deadline": "Hasta las 10:00 horas del 4 de enero de 2027"
-    }
-  ]
+  "boe_date": "20261212",
+  "generated_at": "2026-12-13T00:01:16.157964+01:00",
+  "count": 0,
+  "known_value_count": 0,
+  "total_value_eur": 0,
+  "deadline_count": 0,
+  "items": []
 }
