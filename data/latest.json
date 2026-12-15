@@ -1,9 +1,31 @@
 {
-  "boe_date": "20261212",
-  "generated_at": "2026-12-13T23:45:25.124368+01:00",
-  "count": 0,
-  "known_value_count": 0,
-  "total_value_eur": 0,
-  "deadline_count": 0,
-  "items": []
+  "boe_date": "20261214",
+  "generated_at": "2026-12-15T04:28:52.408109+01:00",
+  "count": 19,
+  "known_value_count": 16,
+  "total_value_eur": 51571222.769999996,
+  "deadline_count": 19,
+  "items": [
+    {
+      "id": "BOE-B-2026-40856",
+      "title": "Anuncio de licitación de: Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Objeto: Obras de construcción, conforme al proyecto básico y de ejecución, del Centro Oceanográfico de Baleares perteneciente a la Agencia Estatal Consejo Superior de Investigaciones Científicas, situado en la calle Moll Vell del puerto de Palma de Mallorca. Expediente: 35581/26.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40856",
+      "value_eur": 15492990.86,
+      "deadline": "Hasta las 14:00 horas del 16 de diciembre de 2026"
+    },
+    {
+      "id": "BOE-B-2026-40810",
+      "title": "Anuncio de licitación de: Jefatura de la Sección de Asuntos Económicos de la Unidad Militar de Emergencias. Objeto: Acuerdo Marco para el suministro de sistemas de simulación para la instrucción y el adiestramiento táctico de la UME. Expediente: 2026/SP03038000/00003276E.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40810",
+      "value_eur": 11707387.09,
+      "deadline": "Hasta las 10:00 horas del 14 de enero de 2027"
+    },
+    {
+      "id": "BOE-B-2026-40857",
+      "title": "Anuncio de licitación de: Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Objeto: Suministro periódico de gas natural destinado a varios centros de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Expediente: LOT16/27.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40857",
+      "value_eur": 6823050.11,
+      "deadline": "Hasta las 14:00 horas del 11 de enero de 2027"
+    }
+  ]
 }
