@@ -1,31 +1,31 @@
 {
-  "boe_date": "20261214",
-  "generated_at": "2026-12-15T04:28:52.408109+01:00",
-  "count": 19,
-  "known_value_count": 16,
-  "total_value_eur": 51571222.769999996,
-  "deadline_count": 19,
+  "boe_date": "20261215",
+  "generated_at": "2026-12-16T03:53:43.506196+01:00",
+  "count": 16,
+  "known_value_count": 15,
+  "total_value_eur": 19169122.75,
+  "deadline_count": 16,
   "items": [
     {
-      "id": "BOE-B-2026-40856",
-      "title": "Anuncio de licitación de: Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Objeto: Obras de construcción, conforme al proyecto básico y de ejecución, del Centro Oceanográfico de Baleares perteneciente a la Agencia Estatal Consejo Superior de Investigaciones Científicas, situado en la calle Moll Vell del puerto de Palma de Mallorca. Expediente: 35581/26.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40856",
-      "value_eur": 15492990.86,
-      "deadline": "Hasta las 14:00 horas del 16 de diciembre de 2026"
+      "id": "BOE-B-2026-41050",
+      "title": "Anuncio de licitación de: ADIF Alta Velocidad - Presidencia. Objeto: Suministro de conductor unipolar aislado para la adecuación de la línea de 66 kv de alimentación a las instalaciones de la estación de Chamartín Fase 1 en régimen de pedido abierto. Expediente: 3.26/20830.0213.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41050",
+      "value_eur": 3737500.0,
+      "deadline": "Hasta las 13:00 horas del 18 de enero de 2027"
     },
     {
-      "id": "BOE-B-2026-40810",
-      "title": "Anuncio de licitación de: Jefatura de la Sección de Asuntos Económicos de la Unidad Militar de Emergencias. Objeto: Acuerdo Marco para el suministro de sistemas de simulación para la instrucción y el adiestramiento táctico de la UME. Expediente: 2026/SP03038000/00003276E.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40810",
-      "value_eur": 11707387.09,
-      "deadline": "Hasta las 10:00 horas del 14 de enero de 2027"
+      "id": "BOE-B-2026-41053",
+      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Ejecución de las obras del proyecto de construcción de la ampliación del paso inferior de la Cañada de la Horta bajo la línea 320 Chinchilla- Cartagena en el término municipal de Cieza (Murcia). Expediente: 3.26/27507.0219.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41053",
+      "value_eur": 3427104.96,
+      "deadline": "Hasta las 13:00 horas del 26 de enero de 2027"
     },
     {
-      "id": "BOE-B-2026-40857",
-      "title": "Anuncio de licitación de: Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Objeto: Suministro periódico de gas natural destinado a varios centros de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Expediente: LOT16/27.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40857",
-      "value_eur": 6823050.11,
-      "deadline": "Hasta las 14:00 horas del 11 de enero de 2027"
+      "id": "BOE-B-2026-41071",
+      "title": "Anuncio de licitación de: Instituto Nacional de Estadística INE. Objeto: Contratación de los trabajos de recogida de datos de la Encuesta de Discapacidad, Autonomía Personal y Situaciones de Dependencia en los hogares en 2027 (EDAD 2027). Expediente: 2026N0059008.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41071",
+      "value_eur": 3241936.62,
+      "deadline": "Hasta las 23:59 horas del 8 de enero de 2027"
     }
   ]
 }
