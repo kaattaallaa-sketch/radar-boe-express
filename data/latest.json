@@ -1,31 +1,31 @@
 {
-  "boe_date": "20261216",
-  "generated_at": "2026-12-16T18:53:42.791209+01:00",
-  "count": 17,
-  "known_value_count": 15,
-  "total_value_eur": 43844535.15,
-  "deadline_count": 17,
+  "boe_date": "20261217",
+  "generated_at": "2026-12-17T15:12:39.100394+01:00",
+  "count": 23,
+  "known_value_count": 21,
+  "total_value_eur": 30118614.01,
+  "deadline_count": 23,
   "items": [
     {
-      "id": "BOE-B-2026-41209",
-      "title": "Anuncio de licitación de: Servicio Español para la Internacionalización de la Educación (SEPIE). Objeto: Servicio de tratamiento de datos, gestión documental y apoyo administrativo para el Servicio Español para la Internacionalización de la Educación, O.A. (SEPIE), vinculado a la gestión del programa Erasmus+, sus iniciativas asociadas y las actuaciones de internacionalización de la educación. Expediente: 2026-066.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41209",
-      "value_eur": 11814390.0,
-      "deadline": "Hasta las 09:30 horas del 4 de enero de 2027"
+      "id": "BOE-B-2026-41338",
+      "title": "Anuncio de licitación de: ADIF -Consejo de Administración. Objeto: Suministro y los servicios de mantenimiento y calibración de equipos de inspección de carril mediante ultrasonidos y corrientes inducidas. Expediente: 4.26/28510.0119.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41338",
+      "value_eur": 7173500.0,
+      "deadline": "Hasta las 10:00 horas del 4 de enero de 2027"
     },
     {
-      "id": "BOE-B-2026-41206",
-      "title": "Anuncio de licitación de: Gerencia de Atención Sanitaria de Melilla - Instituto Nacional de Gestión Sanitaria. Objeto: Servicio de transporte sanitario aéreo para pacientes de la Gerencia de Atención Sanitaria en Melilla dependiente del Instituto Nacional de Gestión Sanitaria - INGESA. Expediente: P.A. 2025-015-GME.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41206",
-      "value_eur": 11813162.75,
-      "deadline": "Hasta las 23:59 horas del 31 de diciembre de 2026"
+      "id": "BOE-B-2026-41343",
+      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Ejecución de las obras del proyecto de adecuación de pasos superiores para la instalación de detectores de caída de objetos y de mejora de pasos superiores de la línea 610 bifurcación Teruel-Sagunto (trayecto: Caminreal-Fuentes Claras-Sagunto). Expediente: 3.26/27507.0319.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41343",
+      "value_eur": 4415993.18,
+      "deadline": "Hasta las 13:00 horas del 26 de enero de 2027"
     },
     {
-      "id": "BOE-B-2026-41203",
-      "title": "Anuncio de licitación de: Dirección del Instituto Nacional de Gestión Sanitaria (INGESA). Objeto: Aseguramiento de la responsabilidad patrimonial y civil en el ámbito del Instituto Nacional de Gestión Sanitaria. Expediente: PA 2026/107.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41203",
-      "value_eur": 4578173.83,
-      "deadline": "Hasta las 23:59 horas del 8 de enero de 2027 (para la presentación de la oferta se aconseja tener en cuenta el horario de asistencia técnica de la Plataforma: de 8:30 a 18:00 de lunes a jueves u de 8:30 a 15:00 los viernes (se excluyen los festivos de acuerdo con el calendario laboral deMadrid))"
+      "id": "BOE-B-2026-41349",
+      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Ejecución de las obras del proyecto de tratamiento del túnel de Otzaurte, PP.KK. 543 + 698, en la línea 100 Madrid - Hendaya, tramo Altsasu - Zegama - Otzaurte (Guipuzcoa). Expediente: 3.26/27507.0286.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41349",
+      "value_eur": 2961875.69,
+      "deadline": "Hasta las 13:00 horas del 26 de enero de 2027"
     }
   ]
 }
