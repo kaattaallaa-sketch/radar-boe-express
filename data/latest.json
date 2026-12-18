@@ -1,31 +1,31 @@
 {
-  "boe_date": "20261217",
-  "generated_at": "2026-12-17T15:12:39.100394+01:00",
-  "count": 23,
-  "known_value_count": 21,
-  "total_value_eur": 30118614.01,
-  "deadline_count": 23,
+  "boe_date": "20261218",
+  "generated_at": "2026-12-18T14:45:43.227014+01:00",
+  "count": 13,
+  "known_value_count": 10,
+  "total_value_eur": 83079674.44,
+  "deadline_count": 13,
   "items": [
     {
-      "id": "BOE-B-2026-41338",
-      "title": "Anuncio de licitación de: ADIF -Consejo de Administración. Objeto: Suministro y los servicios de mantenimiento y calibración de equipos de inspección de carril mediante ultrasonidos y corrientes inducidas. Expediente: 4.26/28510.0119.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41338",
-      "value_eur": 7173500.0,
-      "deadline": "Hasta las 10:00 horas del 4 de enero de 2027"
+      "id": "BOE-B-2026-41445",
+      "title": "Anuncio de licitación de: Dirección General del INTA. Objeto: Construcción del campo de pruebas avanzadas del CETEDEX fase 1. Expediente: 582026111900.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41445",
+      "value_eur": 70702637.95,
+      "deadline": "Hasta las 11:00 horas del 26 de enero de 2027"
     },
     {
-      "id": "BOE-B-2026-41343",
-      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Ejecución de las obras del proyecto de adecuación de pasos superiores para la instalación de detectores de caída de objetos y de mejora de pasos superiores de la línea 610 bifurcación Teruel-Sagunto (trayecto: Caminreal-Fuentes Claras-Sagunto). Expediente: 3.26/27507.0319.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41343",
-      "value_eur": 4415993.18,
-      "deadline": "Hasta las 13:00 horas del 26 de enero de 2027"
+      "id": "BOE-B-2026-41466",
+      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Ejecución de las obras del proyecto de construcción de la rehabilitación de la línea de energía de alimentación de alta tensión a las instalaciones de señalización y telecomunicaciones. Tramo Badalona - Mataró. Expediente: 3.26/27507.0298.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41466",
+      "value_eur": 3970004.82,
+      "deadline": "Hasta las 13:00 horas del 29 de enero de 2027"
     },
     {
-      "id": "BOE-B-2026-41349",
-      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Ejecución de las obras del proyecto de tratamiento del túnel de Otzaurte, PP.KK. 543 + 698, en la línea 100 Madrid - Hendaya, tramo Altsasu - Zegama - Otzaurte (Guipuzcoa). Expediente: 3.26/27507.0286.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41349",
-      "value_eur": 2961875.69,
-      "deadline": "Hasta las 13:00 horas del 26 de enero de 2027"
+      "id": "BOE-B-2026-41459",
+      "title": "Anuncio de licitación de: Jefatura de Asuntos Económicos de la Guardia Civil. Objeto: Prestación de un servicio integral de administración, operación, monitorización, mantenimiento, soporte técnico especializado, gestión de incidencias, gestión de cambios, optimización del rendimiento, continuidad del servicio, recuperación ante contingencias y adaptación tecnológica de los Sistemas de Ingeniería Conjunta de la Guardia Civil. Expediente: I/0146/A/26/2.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41459",
+      "value_eur": 3935267.8,
+      "deadline": "Hasta las 23:59 horas del 18 de enero de 2027"
     }
   ]
 }
