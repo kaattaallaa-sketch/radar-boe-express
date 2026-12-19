@@ -1,31 +1,9 @@
 {
-  "boe_date": "20261218",
-  "generated_at": "2026-12-18T14:45:43.227014+01:00",
-  "count": 13,
-  "known_value_count": 10,
-  "total_value_eur": 83079674.44,
-  "deadline_count": 13,
-  "items": [
-    {
-      "id": "BOE-B-2026-41445",
-      "title": "Anuncio de licitación de: Dirección General del INTA. Objeto: Construcción del campo de pruebas avanzadas del CETEDEX fase 1. Expediente: 582026111900.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41445",
-      "value_eur": 70702637.95,
-      "deadline": "Hasta las 11:00 horas del 26 de enero de 2027"
-    },
-    {
-      "id": "BOE-B-2026-41466",
-      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Ejecución de las obras del proyecto de construcción de la rehabilitación de la línea de energía de alimentación de alta tensión a las instalaciones de señalización y telecomunicaciones. Tramo Badalona - Mataró. Expediente: 3.26/27507.0298.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41466",
-      "value_eur": 3970004.82,
-      "deadline": "Hasta las 13:00 horas del 29 de enero de 2027"
-    },
-    {
-      "id": "BOE-B-2026-41459",
-      "title": "Anuncio de licitación de: Jefatura de Asuntos Económicos de la Guardia Civil. Objeto: Prestación de un servicio integral de administración, operación, monitorización, mantenimiento, soporte técnico especializado, gestión de incidencias, gestión de cambios, optimización del rendimiento, continuidad del servicio, recuperación ante contingencias y adaptación tecnológica de los Sistemas de Ingeniería Conjunta de la Guardia Civil. Expediente: I/0146/A/26/2.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41459",
-      "value_eur": 3935267.8,
-      "deadline": "Hasta las 23:59 horas del 18 de enero de 2027"
-    }
-  ]
+  "boe_date": "20261219",
+  "generated_at": "2026-12-19T14:06:19.991288+01:00",
+  "count": 0,
+  "known_value_count": 0,
+  "total_value_eur": 0,
+  "deadline_count": 0,
+  "items": []
 }
