@@ -1,31 +1,31 @@
 {
-  "boe_date": "20261221",
-  "generated_at": "2026-12-21T17:47:38.386140+01:00",
-  "count": 20,
-  "known_value_count": 18,
-  "total_value_eur": 127063752.89000002,
-  "deadline_count": 20,
+  "boe_date": "20261222",
+  "generated_at": "2026-12-22T15:55:07.691214+01:00",
+  "count": 25,
+  "known_value_count": 25,
+  "total_value_eur": 235731434.1,
+  "deadline_count": 25,
   "items": [
     {
-      "id": "BOE-B-2026-41779",
-      "title": "Anuncio de licitación de: Dirección General del INTA. Objeto: Diseño, suministro e instalación de centro de proceso de datos en CIA-CETEDEX. Expediente: 582026061200.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41779",
-      "value_eur": 50000000.0,
-      "deadline": "Hasta las 11:00 horas del 26 de enero de 2027"
+      "id": "BOE-B-2026-41989",
+      "title": "Anuncio de licitación de: Gerencia de Informática de la Seguridad Social. Objeto: Servicio de apoyo técnico, desarrollo y mantenimiento de sistemas de información de la Gerencia de Informática de la Seguridad Social que dan servicio al Instituto Nacional de la Seguridad Social, Dirección General de Ordenaciónde la Seguridad Social, Servicio Jurídico de la Seguridad Social, Secretaría de Estado de Seguridad Social y Pensiones, así como de la propia GISS. Expediente: 2026/7024.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41989",
+      "value_eur": 122153297.86,
+      "deadline": "Hasta las 23:59 horas del 4 de enero de 2027"
     },
     {
-      "id": "BOE-B-2026-41794",
-      "title": "Anuncio de licitación de: Dirección General de Carreteras. Objeto: OC-LU-26002; 54.715/26 Rehabilitación estructural del firme en la autovía A-6. Entre los PP.KK. 480+000 al 540+440. Calzada derecha. Provincia de Lugo. 32-LU-5090. Expediente: C54262726002.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41794",
-      "value_eur": 30107765.97,
-      "deadline": "Hasta las 19:00 horas del 11 de febrero de 2027"
+      "id": "BOE-B-2026-41986",
+      "title": "Anuncio de licitación de: Gerencia de Informática de la Seguridad Social. Objeto: Servicio asistencia técnica Centros Desarrollo IGSS, y Oficina del Dato. Expediente: 2026/7025.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41986",
+      "value_eur": 70944492.2,
+      "deadline": "Hasta las 23:59 horas del 4 de enero de 2027"
     },
     {
-      "id": "BOE-B-2026-41797",
-      "title": "Anuncio de licitación de: Dirección General de Carreteras. Objeto: OC-BA-26002; 54.893/26 Reconstrucción estructural del firme en la A-66, P.K. 641+500 al 659+000. Tramo: Torremejía - Villafranca de los Barros. Provincia de Badajoz. 32-BA-3850. Expediente: C54260626002.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41797",
-      "value_eur": 16860950.08,
-      "deadline": "Hasta las 19:00 horas del 18 de febrero de 2027"
+      "id": "BOE-B-2026-41962",
+      "title": "Anuncio de licitación de: Dirección General de Carreteras. Objeto: OC-Z-26001; 54.810/26 Rehabilitación superficial y puntualmente estructural del firme en la Autovía A-23. Tramo: Nuevo acceso Norte - L.P. con Huesca. PP.KK. 298+600 a 326+900. Provincia de Zaragoza. 32-Z-4590. Expediente: C54265026001.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41962",
+      "value_eur": 12244697.31,
+      "deadline": "Hasta las 19:00 horas del 18 de marzo de 2027"
     }
   ]
 }
