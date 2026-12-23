@@ -1,31 +1,31 @@
 {
-  "boe_date": "20261222",
-  "generated_at": "2026-12-22T15:55:07.691214+01:00",
-  "count": 25,
-  "known_value_count": 25,
-  "total_value_eur": 235731434.1,
-  "deadline_count": 25,
+  "boe_date": "20261223",
+  "generated_at": "2026-12-23T15:47:52.297967+01:00",
+  "count": 21,
+  "known_value_count": 17,
+  "total_value_eur": 128281097.87999998,
+  "deadline_count": 21,
   "items": [
     {
-      "id": "BOE-B-2026-41989",
-      "title": "Anuncio de licitación de: Gerencia de Informática de la Seguridad Social. Objeto: Servicio de apoyo técnico, desarrollo y mantenimiento de sistemas de información de la Gerencia de Informática de la Seguridad Social que dan servicio al Instituto Nacional de la Seguridad Social, Dirección General de Ordenaciónde la Seguridad Social, Servicio Jurídico de la Seguridad Social, Secretaría de Estado de Seguridad Social y Pensiones, así como de la propia GISS. Expediente: 2026/7024.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41989",
-      "value_eur": 122153297.86,
-      "deadline": "Hasta las 23:59 horas del 4 de enero de 2027"
+      "id": "BOE-B-2026-42093",
+      "title": "Anuncio de licitación de: Junta de Contratación del Ejército de Tierra. Objeto: Adquisicion de granadas 40 x 53 mm. Expediente: 2026/ETSAE0906/00003490E.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42093",
+      "value_eur": 82145360.0,
+      "deadline": "Hasta las 10:00 horas del 22 de enero de 2027"
     },
     {
-      "id": "BOE-B-2026-41986",
-      "title": "Anuncio de licitación de: Gerencia de Informática de la Seguridad Social. Objeto: Servicio asistencia técnica Centros Desarrollo IGSS, y Oficina del Dato. Expediente: 2026/7025.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41986",
-      "value_eur": 70944492.2,
-      "deadline": "Hasta las 23:59 horas del 4 de enero de 2027"
+      "id": "BOE-B-2026-42140",
+      "title": "Anuncio de licitación de: Dirección General de Carreteras. Objeto: OC-J-26001; 54.705/26 Rehabilitación estructural y superficial de firme entre los pp.kk. 312+950 y 329+000 de la Autovía del Sur, A-4. Provincia de Jaén. 32-J-4680. Expediente: C54262326001.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42140",
+      "value_eur": 22489893.38,
+      "deadline": "Hasta las 19:00 horas del 29 de marzo de 2027"
     },
     {
-      "id": "BOE-B-2026-41962",
-      "title": "Anuncio de licitación de: Dirección General de Carreteras. Objeto: OC-Z-26001; 54.810/26 Rehabilitación superficial y puntualmente estructural del firme en la Autovía A-23. Tramo: Nuevo acceso Norte - L.P. con Huesca. PP.KK. 298+600 a 326+900. Provincia de Zaragoza. 32-Z-4590. Expediente: C54265026001.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41962",
-      "value_eur": 12244697.31,
-      "deadline": "Hasta las 19:00 horas del 18 de marzo de 2027"
+      "id": "BOE-B-2026-42056",
+      "title": "Anuncio de licitación de: Mesa del Congreso de los Diputados. Objeto: Servicios de telefonía fija, móvil y otras comunicaciones para el Congreso de los Diputados. Expediente: CON-P2026/5400009.0.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42056",
+      "value_eur": 4760460.0,
+      "deadline": "Hasta las 14:00 horas del 19 de enero de 2027"
     }
   ]
 }
