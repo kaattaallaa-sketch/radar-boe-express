@@ -1,9 +1,31 @@
 {
-  "boe_date": "20261226",
-  "generated_at": "2026-12-27T15:26:38.921396+01:00",
-  "count": 0,
-  "known_value_count": 0,
-  "total_value_eur": 0,
-  "deadline_count": 0,
-  "items": []
+  "boe_date": "20261228",
+  "generated_at": "2026-12-28T18:39:30.485644+01:00",
+  "count": 9,
+  "known_value_count": 9,
+  "total_value_eur": 13355218.33,
+  "deadline_count": 9,
+  "items": [
+    {
+      "id": "BOE-B-2026-42714",
+      "title": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Consultoría y asistencia técnica para el control y vigilancia de las obras de ejecución del proyecto de construcción de la nueva estación intermodal de Gijón. Fase 1: remodelación del entorno urbano de la calle Carlos Marx. Expediente: 3.26/06110.0268.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42714",
+      "value_eur": 3159548.56,
+      "deadline": "Hasta las 13:00 horas del 8 de febrero de 2027"
+    },
+    {
+      "id": "BOE-B-2026-42713",
+      "title": "Anuncio de licitación de: ADIF Alta Velocidad - Presidencia. Objeto: Servicio de instalación y suministro de placas de asiento en líneas de alta velocidad (3 lotes). Expediente: 3.26/20810.0116.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42713",
+      "value_eur": 2620149.42,
+      "deadline": "Hasta las 11:00 horas del 25 de enero de 2027"
+    },
+    {
+      "id": "BOE-B-2026-42707",
+      "title": "Anuncio de licitación de: Dirección General del Sector Ferroviario. Objeto: Contrato de servicios para la redacción de Estudios Informativos: Cercanías de Madrid. Eje Transversal Este-Suroeste, Aumento de capacidad del tramo O'Donnell-San Fernando de Henares y otras actuaciones asociadas. Expediente: 2026F2830440.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42707",
+      "value_eur": 2275000.0,
+      "deadline": "Hasta las 15:00 horas del 1 de febrero de 2027"
+    }
+  ]
 }
