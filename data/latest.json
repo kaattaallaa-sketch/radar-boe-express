@@ -1,31 +1,9 @@
 {
-  "boe_date": "20261229",
-  "generated_at": "2026-12-29T16:43:31.820394+01:00",
-  "count": 25,
-  "known_value_count": 24,
-  "total_value_eur": 75229949.25999999,
-  "deadline_count": 25,
-  "items": [
-    {
-      "id": "BOE-B-2026-42860",
-      "title": "Anuncio de licitación de: Junta de Contratación de los Servicios Centrales en el Ministerio de Hacienda. Objeto: Servicios de soporte técnico y de consultoría de sistemas de la Oficina de Informática Presupuestaria con destino a la Intervención General de la Administración del Estado. Expediente: 2026-23.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42860",
-      "value_eur": 26020274.56,
-      "deadline": "Hasta las 23:59 horas del 27 de enero de 2027 (se recomienda descargar la herramienta de presentacion de ofertas con tiempo suficiente y no esperar a presentar la oferta al ultimo momento, para poder solventar, en su caso, cualquier problema tecnico que pudiera surgir)"
-    },
-    {
-      "id": "BOE-B-2026-42862",
-      "title": "Anuncio de licitación de: Junta de Contratación de los Servicios Centrales en el Ministerio de Hacienda. Objeto: Servicios de desarrollo y mantenimiento evolutivo de aplicaciones para el entorno tecnológico de la Subsecretaría del Departamento. Expediente: 2026-17.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42862",
-      "value_eur": 20039716.22,
-      "deadline": "Hasta las 23:59 horas del 2 de febrero de 2027 (se recomienda descargar la herramienta de presentacion de ofertas con tiempo suficiente y no esperar a presentar la oferta al ultimo momento, para poder solventar, en su caso, cualquier problema tecnico que pudiera surgir)"
-    },
-    {
-      "id": "BOE-B-2026-42884",
-      "title": "Anuncio de licitación de: Dirección General del Agua. Objeto: Contratación de servicios de control y vigilancia y coordinación de seguridad y salud de las obras del proyecto de protección frente a inundaciones en el Barranco de la Saleta. Tramo 2, Aldaia a Vía Verde, Valencia. Expediente: 08.413-0173/0611.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42884",
-      "value_eur": 7175409.77,
-      "deadline": "Hasta las 23:59 horas del 19 de enero de 2027"
-    }
-  ]
+  "boe_date": "20261230",
+  "generated_at": "2026-12-30T15:59:31.781630+01:00",
+  "count": 0,
+  "known_value_count": 0,
+  "total_value_eur": 0,
+  "deadline_count": 0,
+  "items": []
 }
