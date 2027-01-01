@@ -1,31 +1,9 @@
 {
-  "boe_date": "20261231",
-  "generated_at": "2026-12-31T16:13:10.642649+01:00",
-  "count": 20,
-  "known_value_count": 17,
-  "total_value_eur": 40754856.43000001,
-  "deadline_count": 20,
-  "items": [
-    {
-      "id": "BOE-B-2026-42980",
-      "title": "Anuncio de licitación de: Junta de Contratación del Ministerio de Trabajo y Economía Social. Objeto: Servicio de administración y gestión de sistemas y comunicaciones del Ministerio de Trabajo y Economía Social. Expediente: 10000691/2026.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42980",
-      "value_eur": 11411784.88,
-      "deadline": "Hasta las 10:00 horas del 8 de febrero de 2027"
-    },
-    {
-      "id": "BOE-B-2026-42981",
-      "title": "Anuncio de licitación de: Junta de Contratación del Ministerio de Trabajo y Economía Social. Objeto: Servicio de agencia de viajes para el Ministerio de Trabajo y Economía Social. Expediente: 10000733/2026.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42981",
-      "value_eur": 6743801.67,
-      "deadline": "Hasta las 10:00 horas del 18 de enero de 2027"
-    },
-    {
-      "id": "BOE-B-2026-42960",
-      "title": "Anuncio de licitación de: Dirección General del INTA. Objeto: Suministro de tres bocas de fuego 155/52 y dos afustes polivalentes de 155 sobre pls. Expediente: 582026099300.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42960",
-      "value_eur": 6337601.11,
-      "deadline": "Hasta las 11:00 horas del 26 de enero de 2027"
-    }
-  ]
+  "boe_date": "20270101",
+  "generated_at": "2027-01-01T16:44:44.597007+01:00",
+  "count": 0,
+  "known_value_count": 0,
+  "total_value_eur": 0,
+  "deadline_count": 0,
+  "items": []
 }
